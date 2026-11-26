@@ -1,0 +1,182 @@
+/* Body padding to account for fixed navbar */
+/* Body and background setup */
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 56px; /* Space for fixed navbar */
+  background-color: #FAF9F6; /* Beige background to match index.php */
+}
+
+/* Navbar styling (keeps brown color) */
+.navbar {
+  margin-top: 0 !important;
+  padding: 0.5rem 1rem;
+  min-height: 56px;
+  background-color: #6C4E3D !important;
+  font-family: 'Open Sans', sans-serif;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  align-items: center !important; /* Add this */
+}
+/* Add this new rule for the search form container */
+.navbar .d-flex.align-items-center {
+  height: 100%;
+  align-items: center !important;
+}
+/* Update the search form styling */
+.navbar .d-flex.me-3 {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  align-items: center;
+}
+/* Ensure form elements align properly */
+.navbar .form-control {
+  height: 38px; /* Fixed height */
+  margin-top: 0 !important;
+}
+.navbar .btn-outline-light {
+  height: 38px; /* Match search input height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+}
+/* Nav items (prevents text wrapping) */
+.nav-item {
+  white-space: nowrap;
+  padding: 0 0.5rem;
+}
+
+/* Navbar brand and links */
+.navbar-brand,
+.nav-link {
+  color: #FAF9F6 !important;
+}
+
+/* Force header-specific styles (add to header.css) */
+.navbar-brand {
+  font-size: 1.25rem !important; /* Fixed size (Bootstrap default) */
+  font-family: 'Lora', serif !important;
+  color: #FAF9F6 !important;
+}
+
+.navbar-brand strong {
+  font-size: inherit !important; /* Prevent size inheritance */
+}
+
+/* Logo font */
+.navbar-brand strong {
+  font-family: 'Lora', serif;
+}
+
+  /* Tabs styling */
+  .nav-tabs .nav-link.active {
+    background-color: #A0522D;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px 5px 0 0;
+  }
+
+  .nav-tabs .nav-link {
+    color: #6C4E3D;
+    font-weight: 600;
+  }
+
+/* Login/Signup button */
+#login-btn {
+  background-color: #6C4E3D;
+  color: #FAF9F6;
+  border: 1px solid #FAF9F6;
+  outline: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+#login-btn:hover {
+  background-color: #A0522D;
+  color: white;
+  cursor: pointer;
+}
+
+#login-btn:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Outline buttons (e.g., Enquiry) */
+.btn-outline-light {
+  color: #FAF9F6;
+  border-color: #FAF9F6;
+}
+
+.btn-outline-light:hover {
+  background-color: #6C4E3D;
+  color: white;
+  border-color: #FAF9F6;
+}
+
+/* Search input */
+#searchInput:focus {
+  border-color: #000 !important;
+  box-shadow: none !important;
+  outline: none;
+}
+
+/* Modal styles (for header modals) */
+.modal-backdrop.show {
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1040;
+}
+
+.modal {
+  z-index: 1050;
+}
+
+.modal-content {
+  z-index: 1060;
+  background-color: #fff;
+  margin: 8% auto;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 400px;
+  position: relative;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #555;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+/* Modal tabs */
+.modal-tab {
+  background-color: #F5EBDD;
+  border: 1px solid #A0522D;
+  color: #6C4E3D;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border-radius: 6px 6px 0 0;
+  border-bottom: none;
+}
+
+.modal-tab.active {
+  background-color: #A0522D;
+  color: white;
+}
+
+.modal-tab:hover {
+  background-color: #8B4513;
+  color: white;
+}
